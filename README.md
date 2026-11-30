@@ -1,5 +1,9 @@
 # BTC 24h race bot
 
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/dabvidgrifin-create/btc-race-24h-20261130-0200-dabvid/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/dabvidgrifin-create/btc-race-24h-20261130-0200-dabvid/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
 A bot that trades Coinbase Wrapped BTC (CBBTC) against USDC, minute by
 minute, long only, from 1000 USDC of paper money. One asset, one open
 position, at most one order per bar. Python 3.13, standard library only,
